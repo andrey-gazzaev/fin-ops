@@ -1,26 +1,149 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-inter: "Inter", sans-serif;
+
+  --text-display: 48px;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--line-height: 56px;
+  --text-display--font-weight: 700;
+  --text-display--font-family: var(--font-inter);
+  --text-display--font-style: normal;
+
+  --text-h1: 36px;
+  --text-h1--letter-spacing: -0.02em;
+  --text-h1--line-height: 44px;
+  --text-h1--font-weight: 700;
+  --text-h1--font-family: var(--font-inter);
+  --text-h1--font-style: normal;
+
+  --text-h1-mobile: 28px;
+  --text-h1-mobile--letter-spacing: -0.01em;
+  --text-h1-mobile--line-height: 34px;
+  --text-h1-mobile--font-weight: 700;
+  --text-h1-mobile--font-family: var(--font-inter);
+  --text-h1-mobile--font-style: normal;
+
+  --text-h2: 30px;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h2--line-height: 38px;
+  --text-h2--font-weight: 600;
+  --text-h2--font-family: var(--font-inter);
+  --text-h2--font-style: normal;
+
+  --text-h3: 24px;
+  --text-h3--line-height: 32px;
+  --text-h3--font-weight: 600;
+  --text-h3--font-family: var(--font-inter);
+  --text-h3--font-style: normal;
+
+  --text-h4: 20px;
+  --text-h4--line-height: 28px;
+  --text-h4--font-weight: 600;
+  --text-h4--font-family: var(--font-inter);
+  --text-h4--font-style: normal;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+  --text-body-lg--font-family: var(--font-inter);
+  --text-body-lg--font-style: normal;
+
+  --text-body: 14px;
+  --text-body--line-height: 24px;
+  --text-body--font-weight: 400;
+  --text-body--font-family: var(--font-inter);
+  --text-body--font-style: normal;
+
+  --text-label: 13px;
+  --text-label--letter-spacing: 0.01em;
+  --text-label--line-height: 16px;
+  --text-label--font-weight: 600;
+  --text-label--font-family: var(--font-inter);
+  --text-label--font-style: normal;
+
+  --text-caption: 12px;
+  --text-caption--line-height: 18px;
+  --text-caption--font-weight: 500;
+  --text-caption--font-family: var(--font-inter);
+  --text-caption--font-style: normal;
+
+  --color-primary-0: #ffffff;
+  --color-primary-50: #F6EEFF;
+  --color-primary-100: #E9DDFF;
+  --color-primary-200: #CFBCFF;
+  --color-primary-300: #B69DF7;
+  --color-primary-400: #9A83DB;
+  --color-primary-500: #8069BF;
+  --color-primary-600: #6750A4;
+  --color-primary-700: #4F378A;
+  --color-primary-800: #381E72;
+  --color-primary-900: #22005D;
+  --color-primary-1000: #000000;
+
+  --color-secondary-0: #ffffff;
+  --color-secondary-50: #e8e6ec;
+  --color-secondary-100: #c5c1d2;
+  --color-secondary-200: #a099b4;
+  --color-secondary-300: #7c7296;
+  --color-secondary-400: #635781;
+  --color-secondary-500: #4b3b76;
+  --color-secondary-600: #453771;
+  --color-secondary-700: #3b2f69;
+  --color-secondary-800: #332961;
+  --color-secondary-900: #241e54;
+  --color-secondary-1000: #000000;
+
+  --color-tertiary-0: #ffffff;
+  --color-tertiary-50: #f9f9e8;
+  --color-tertiary-100: #efefc7;
+  --color-tertiary-200: #e5e4a3;
+  --color-tertiary-300: #ddda83;
+  --color-tertiary-400: #d8d36e;
+  --color-tertiary-500: #d2cc5d;
+  --color-tertiary-600: #cebc56;
+  --color-tertiary-700: #c9a84d;
+  --color-tertiary-800: #c29444;
+  --color-tertiary-900: #b67335;
+  --color-tertiary-1000: #000000;
+  
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #fcf9ff;
+  --color-neutral-100: #f8f4fc;
+  --color-neutral-200: #f2eef6;
+  --color-neutral-300: #e4e1e8;
+  --color-neutral-400: #c1bec5;
+  --color-neutral-500: #a29fa7;
+  --color-neutral-600: #79767d;
+  --color-neutral-700: #656269;
+  --color-neutral-800: #464349;
+  --color-neutral-900: #242227;
+  --color-neutral-1000: #000000;
+
+  --radius-sm: 0.25rem;
+  --radius: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --spacing-base: 4px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme static {
+  --color-primary: var(--color-primary-300);
+  --color-secondary: var(--color-secondary-300);
+  --color-tertiary: var(--color-tertiary-700);
+  --color-neutral: var(--color-neutral-600);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+html {
+  font-family: var(--font-inter);
 }
