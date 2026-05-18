@@ -1,11 +1,17 @@
 import { memo, useMemo, type ButtonHTMLAttributes } from "react";
 import { twJoin } from "tailwind-merge";
 
-export type ButtonProps = Readonly<ButtonHTMLAttributes<HTMLButtonElement>> & {
+export type ButtonProps = Readonly<ButtonHTMLAttributes<HTMLButtonElement>> & Readonly<{
+
+	/** Variant of the button. */
 	variant?: "primary";
+
+	/** Mode of the button. */
 	mode?: "text" | "outline" | "filled";
+
+	/** Icon to display on the button. */
 	icon?: (color: string) => React.ReactNode;
-};
+}>;
 
 const commonStyles = "text-label w-full flex items-center justify-center rounded spacing-sm py-[8px] gap-[8px]";
 
