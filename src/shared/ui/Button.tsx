@@ -1,3 +1,5 @@
+'use client';
+
 import { memo, useMemo, type ButtonHTMLAttributes } from "react";
 import { twJoin } from "tailwind-merge";
 

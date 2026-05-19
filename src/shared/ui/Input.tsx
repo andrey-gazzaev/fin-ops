@@ -1,3 +1,5 @@
+'use client';
+
 import { InputHTMLAttributes, memo } from "react";
 
 export type InputProps = Readonly<InputHTMLAttributes<HTMLInputElement>> &
